@@ -5,8 +5,9 @@
 - 블로그: https://m.blog.naver.com/zova1
 - 글 목록 페이지: https://bravecat79.github.io/yukanote-index/
 
-## 글 목록 (389편)
+## 글 목록 (390편)
 
+- [트라이 런닝 아동용 여아 사이즈표에서는 70만 빠져 있어요](https://m.blog.naver.com/zova1/224497197588) · 2026-11-29
 - [태아검진휴가 기준 4주, 임신 주수를 4주씩 끊어 세요](https://m.blog.naver.com/zova1/224495245276) · 2026-11-28
 - [아기 풋워머 사용 연령 표기가 없으면 사이즈는 어떻게 볼까?](https://m.blog.naver.com/zova1/224496129788) · 2026-11-28
 - [해피달링 아기비데 평점 4.68 뒤에 있는 세면대 조건](https://m.blog.naver.com/zova1/224496133907) · 2026-11-28
