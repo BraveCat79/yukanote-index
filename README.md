@@ -5,8 +5,9 @@
 - 블로그: https://m.blog.naver.com/zova1
 - 글 목록 페이지: https://bravecat79.github.io/yukanote-index/
 
-## 글 목록 (393편)
+## 글 목록 (394편)
 
+- [아가드 네일트리머는 왜 손톱가위 대신 찾을까?](https://m.blog.naver.com/zova1/224498635578) · 2026-11-30
 - [트라이 런닝 아동용 여아 사이즈표에서는 70만 빠져 있어요](https://m.blog.naver.com/zova1/224497197588) · 2026-11-29
 - [유치원 추첨제외는 탈락일까? 대기번호 없는 칸이 뜻하는 것](https://m.blog.naver.com/zova1/224497205234) · 2026-11-29
 - [어린이 크리스마스 공연 경기 7곳 날짜와 관람 연령](https://m.blog.naver.com/zova1/224497209835) · 2026-11-29
