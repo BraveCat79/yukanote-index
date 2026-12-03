@@ -5,8 +5,9 @@
 - 블로그: https://m.blog.naver.com/zova1
 - 글 목록 페이지: https://bravecat79.github.io/yukanote-index/
 
-## 글 목록 (401편)
+## 글 목록 (402편)
 
+- [공무원 육아휴직 수당 석 달 넘으면 상한이 200만원으로](https://m.blog.naver.com/zova1/224501655626) · 2026-12-02
 - [프라하우스 손목보호대 2개입 좌우 겸용, 압박은 직접 조절](https://m.blog.naver.com/zova1/224500112215) · 2026-12-01
 - [초등학교 질병결석 서류 이틀까지는 병원 서류 없이도 돼요](https://m.blog.naver.com/zova1/224500117403) · 2026-12-01
 - [한국잡월드 메카이브는 엄마 아빠도 같이 만들 수 있을까?](https://m.blog.naver.com/zova1/224500121839) · 2026-12-01
