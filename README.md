@@ -5,8 +5,10 @@
 - 블로그: https://m.blog.naver.com/zova1
 - 글 목록 페이지: https://bravecat79.github.io/yukanote-index/
 
-## 글 목록 (412편)
+## 글 목록 (414편)
 
+- [RSV바이러스 격리는 확진일 아닌 증상 시작일부터 세요](https://m.blog.naver.com/zova1/224504709124) · 2026-12-05
+- [헬로디노 바운서 조립 구조, 2단 분리에 무게 2,100g인 휴대형](https://m.blog.naver.com/zova1/224505307165) · 2026-12-05
 - [뉴발란스 키즈 바람막이 평점 4.91, 4점 이상 99%인 에어 글로시](https://m.blog.naver.com/zova1/224504324030) · 2026-12-04
 - [슈톨렌 애착인형은 신생아 손에 쥐여 줘도 되는 인형일까?](https://m.blog.naver.com/zova1/224504328622) · 2026-12-04
 - [BCG 접종 시기 4주를 넘겨도 생후 2개월까지는 검사 없이 맞아요](https://m.blog.naver.com/zova1/224504333110) · 2026-12-04
