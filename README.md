@@ -5,8 +5,9 @@
 - 블로그: https://m.blog.naver.com/zova1
 - 글 목록 페이지: https://bravecat79.github.io/yukanote-index/
 
-## 글 목록 (426편)
+## 글 목록 (427편)
 
+- [타요 장난감 '자이언트 맥스' 평점 4.91인데 연령 표기는 없어요](https://m.blog.naver.com/zova1/224508908688) · 2026-12-08
 - [2027년 출산지원금 1월 소급, 1~6월생은 무엇을 먼저 받나요?](https://m.blog.naver.com/zova1/224506682786) · 2026-12-07
 - [스파오키즈 파자마 긴팔은 봄가을용 표기라 한겨울엔 수면 라인을 봐요](https://m.blog.naver.com/zova1/224507573143) · 2026-12-07
 - [인천 국립생물자원관 예약 없이 가도 되는데 '이 경우'만 달라요](https://m.blog.naver.com/zova1/224507576725) · 2026-12-07
