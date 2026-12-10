@@ -5,8 +5,9 @@
 - 블로그: https://m.blog.naver.com/zova1
 - 글 목록 페이지: https://bravecat79.github.io/yukanote-index/
 
-## 글 목록 (430편)
+## 글 목록 (431편)
 
+- [키즈 방한 부츠 겉면 투명 코팅을 방수로 읽어도 될까?](https://m.blog.naver.com/zova1/224510216139) · 2026-12-09
 - [타요 장난감 '자이언트 맥스' 평점 4.91인데 연령 표기는 없어요](https://m.blog.naver.com/zova1/224508908688) · 2026-12-08
 - [아워 패딩조끼, 평소 입던 사이즈 그대로 사도 딱 맞을까?](https://m.blog.naver.com/zova1/224508917446) · 2026-12-08
 - [뽀로로파크 세종 쉬는 날 없이 매일 저녁 7시까지 여는 실내 놀이터](https://m.blog.naver.com/zova1/224508923298) · 2026-12-08
