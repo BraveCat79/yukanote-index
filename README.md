@@ -5,9 +5,10 @@
 - 블로그: https://m.blog.naver.com/zova1
 - 글 목록 페이지: https://bravecat79.github.io/yukanote-index/
 
-## 글 목록 (434편)
+## 글 목록 (435편)
 
 - [친정엄마 산후도우미 급여가 엄마 통장에 바로 안 꽂히는 구조](https://m.blog.naver.com/zova1/224511118033) · 2026-12-10
+- [레스티맘 손목보호대 엄지 고리는 언제 걸고 언제 빼나요](https://m.blog.naver.com/zova1/224511572083) · 2026-12-10
 - [키즈 방한 부츠 겉면 투명 코팅을 방수로 읽어도 될까?](https://m.blog.naver.com/zova1/224510216139) · 2026-12-09
 - [아이팜 유아 세면대 물은 한 번 채우면 몇 분이나 나올까?](https://m.blog.naver.com/zova1/224510220021) · 2026-12-09
 - [서대문자연사박물관 주차 '만차' 뜨면 연북중 운동장 2,000원](https://m.blog.naver.com/zova1/224510224942) · 2026-12-09
