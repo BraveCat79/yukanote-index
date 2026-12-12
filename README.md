@@ -5,10 +5,11 @@
 - 블로그: https://m.blog.naver.com/zova1
 - 글 목록 페이지: https://bravecat79.github.io/yukanote-index/
 
-## 글 목록 (438편)
+## 글 목록 (439편)
 
 - [어린이집 겨울방학 긴급보육, 방학에도 통합보육으로 맡길 수 있어요](https://m.blog.naver.com/zova1/224511843951) · 2026-12-11
 - [화유 후 재임신 시기, 첫 생리보다 배란이 먼저 올 수 있어요](https://m.blog.naver.com/zova1/224511909035) · 2026-12-11
+- [에이블 스핀플러스 트라이크, 6.6kg 가벼움이 장점이자 단점인 이유](https://m.blog.naver.com/zova1/224512770370) · 2026-12-11
 - [친정엄마 산후도우미 급여가 엄마 통장에 바로 안 꽂히는 구조](https://m.blog.naver.com/zova1/224511118033) · 2026-12-10
 - [레스티맘 손목보호대 엄지 고리는 언제 걸고 언제 빼나요](https://m.blog.naver.com/zova1/224511572083) · 2026-12-10
 - [피에고 아기띠는 신생아 때부터 쓸 수 있을까요](https://m.blog.naver.com/zova1/224511576441) · 2026-12-10
