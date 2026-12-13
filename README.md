@@ -5,8 +5,9 @@
 - 블로그: https://m.blog.naver.com/zova1
 - 글 목록 페이지: https://bravecat79.github.io/yukanote-index/
 
-## 글 목록 (443편)
+## 글 목록 (444편)
 
+- [엔밀리밀리 낱말카드 실사 사진에 의성어 의태어까지 담긴 구성](https://m.blog.naver.com/zova1/224513718854) · 2026-12-12
 - [어린이집 겨울방학 긴급보육, 방학에도 통합보육으로 맡길 수 있어요](https://m.blog.naver.com/zova1/224511843951) · 2026-12-11
 - [화유 후 재임신 시기, 첫 생리보다 배란이 먼저 올 수 있어요](https://m.blog.naver.com/zova1/224511909035) · 2026-12-11
 - [에이블 스핀플러스 트라이크, 6.6kg 가벼움이 장점이자 단점인 이유](https://m.blog.naver.com/zova1/224512770370) · 2026-12-11
