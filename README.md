@@ -5,10 +5,12 @@
 - 블로그: https://m.blog.naver.com/zova1
 - 글 목록 페이지: https://bravecat79.github.io/yukanote-index/
 
-## 글 목록 (448편)
+## 글 목록 (450편)
 
 - [복지로 모의계산 결과가 대상으로 나오면 그대로 받을 수 있을까?](https://m.blog.naver.com/zova1/224514088961) · 2026-12-13
 - [초등 방과후 통합플랫폼, 이름과 달리 부산 학교용이에요](https://m.blog.naver.com/zova1/224514130247) · 2026-12-13
+- [국립중앙박물관 어린이박물관 누리집과 세종 국립어린이박물관은 다른 곳이에요](https://m.blog.naver.com/zova1/224514239349) · 2026-12-13
+- [PA PPSU 젖병 차이 가벼운 쪽과 오래 버티는 쪽은 어디일까](https://m.blog.naver.com/zova1/224514652652) · 2026-12-13
 - [엔밀리밀리 낱말카드 실사 사진에 의성어 의태어까지 담긴 구성](https://m.blog.naver.com/zova1/224513718854) · 2026-12-12
 - [그린맘 젖꼭지 호환 궁금할 때 모유촉 slim은 어느 젖병에 맞을까?](https://m.blog.naver.com/zova1/224513722386) · 2026-12-12
 - [제대혈 보관 비용 15년 100만 원대인데 기증은 왜 무료일까](https://m.blog.naver.com/zova1/224513740512) · 2026-12-12
