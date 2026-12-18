@@ -5,10 +5,11 @@
 - 블로그: https://m.blog.naver.com/zova1
 - 글 목록 페이지: https://bravecat79.github.io/yukanote-index/
 
-## 글 목록 (469편)
+## 글 목록 (470편)
 
 - [서울빛초롱축제 포켓몬 트리는 청계광장 아닌 장통교 쪽이에요](https://m.blog.naver.com/zova1/224519756329) · 2026-12-17
 - [대관령 양떼목장 겨울엔 양이 초원 아닌 축사에 있어요](https://m.blog.naver.com/zova1/224519770157) · 2026-12-17
+- [브루더 장난감 크레인·덤프트럭, 선물 전에 볼 길이 549mm](https://m.blog.naver.com/zova1/224520613770) · 2026-12-17
 - [혼인 출산 세액공제 폐지, 올해 혼인신고한 부부는 받을까요](https://m.blog.naver.com/zova1/224518418939) · 2026-12-16
 - [파라다이스시티 크리스마스 마켓은 호텔에 안 묵어도 무료예요](https://m.blog.naver.com/zova1/224518437573) · 2026-12-16
 - [핑크퐁 장난감 as는 방문 접수가 없어요, 택배비는 반만 내요](https://m.blog.naver.com/zova1/224518442099) · 2026-12-16
