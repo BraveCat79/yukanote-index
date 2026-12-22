@@ -5,8 +5,9 @@
 - 블로그: https://m.blog.naver.com/zova1
 - 글 목록 페이지: https://bravecat79.github.io/yukanote-index/
 
-## 글 목록 (489편)
+## 글 목록 (490편)
 
+- [엠엠즈 잠옷 키즈 극세사, 한 사이즈 크게 사면 너무 클까요?](https://m.blog.naver.com/zova1/224525468474) · 2026-12-21
 - [유치원 오리엔테이션 복장, 아이 옷보다 보호자 옷차림이 먼저인 이유](https://m.blog.naver.com/zova1/224523333826) · 2026-12-20
 - [장유 공동육아나눔터는 가입신청서 한 장이면 시작돼요](https://m.blog.naver.com/zova1/224523337354) · 2026-12-20
 - [아이팜 미끄럼틀 조립보다 먼저 볼 것은 벽에 붙일 자리](https://m.blog.naver.com/zova1/224524118702) · 2026-12-20
