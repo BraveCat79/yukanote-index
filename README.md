@@ -5,8 +5,9 @@
 - 블로그: https://m.blog.naver.com/zova1
 - 글 목록 페이지: https://bravecat79.github.io/yukanote-index/
 
-## 글 목록 (495편)
+## 글 목록 (496편)
 
+- [레고 크리스마스 트리 오르골, 레고 세트가 아닌 구매대행 블록 오르골](https://m.blog.naver.com/zova1/224526883234) · 2026-12-22
 - [엠엠즈 잠옷 키즈 극세사, 한 사이즈 크게 사면 너무 클까요?](https://m.blog.naver.com/zova1/224525468474) · 2026-12-21
 - [롯데타운 크리스마스 마켓 예약 놓쳤다면, 무료 입장은 현장 대기로 돼요](https://m.blog.naver.com/zova1/224525474758) · 2026-12-21
 - [기저귀바우처 잔액조회, 카드 앱과 홈페이지 숫자가 다른 이유](https://m.blog.naver.com/zova1/224525479184) · 2026-12-21
